@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
-[![Agent](https://make.fun/badge-agent.svg)](https://make.fun)
-[![Bounty](https://make.fun/badge-bounty.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/soyoungsalo-design/vela-survey/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/soyoungsalo-design/vela-survey/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
 
 # VELA SURVEY — Chart the Unmapped Reaches
 
@@ -64,3 +64,7 @@ No build step, no install, no network request.
   `/output` and writes `dossier.json`
 - `vendor/makefun-game.ts` — make.fun's dossier library, copied unchanged
 - `screenshots/` — 4 real renders of the game running in a browser
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=xnae7b30&utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards</sub>
